@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# Database
+db/*.db
+
+# Reports
+reports/*.csv
+
+# Config (if contains secrets)
+config/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
